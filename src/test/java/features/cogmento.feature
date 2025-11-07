@@ -6,5 +6,9 @@ Feature: Test OHRM CRM
     When user enter valid username and password
     Then user click on login button
 
- 
-    
+@PIM_Page @ShiwaniS @Regression    
+    Scenario: Test PIM page
+    Given  User click on PIM button
+    Then User click on Add_Emp button
+    And User enter "Shiwani" as firstName and "Vinayak" as MidName and "Sonawane" as lastName
+    And Click on Save button
